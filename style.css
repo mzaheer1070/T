@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(190, 95, 0);
+    text-align: center;
+}
+#btn
+{
+    border-radius: 10px;
+    background-color: crimson;
+    font-weight: bolder;
+}
